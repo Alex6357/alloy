@@ -9,6 +9,8 @@
 
 **The Result?** A desktop app architecture that retains the DX of React/Solid but targets the performance profile of native Rust applications.
 
+![demo](https://github.com/user-attachments/assets/eeb2c73e-9355-4208-ae85-3a7f9bb8a168)
+
 ---
 
 ## 🗺️ The Evolution Roadmap
