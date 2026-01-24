@@ -1,0 +1,22 @@
+{
+  "name": "alloy-frontend",
+  "version": "0.1.0",
+  "description": "SolidJS frontend for Alloy runtime",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "type-check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "solid-js": "^1.8.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0",
+    "vite": "^5.0.0",
+    "vite-plugin-solid": "^2.10.0",
+    "solid-devtools": "^0.28.0"
+  }
+}

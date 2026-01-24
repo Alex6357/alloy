@@ -1,0 +1,7 @@
+{
+    "chat.tools.terminal.autoApprove": {
+        "cargo run": true,
+        "cargo build": true,
+        "npm run build": true
+    }
+}
