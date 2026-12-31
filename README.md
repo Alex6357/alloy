@@ -1,5 +1,9 @@
 # Alloy - Solid + Rust
 
+> [!NOTE]
+> Public archived.
+> Working on a new framework based on blitz.
+
 > **A "No-DOM" GUI Runtime: SolidJS Logic driving Rust GPUI Rendering.**
 
 [![Status](https://img.shields.io/badge/Status-Experimental%20PoC-orange)](https://github.com/alex6357/alloy)
